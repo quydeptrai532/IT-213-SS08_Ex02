@@ -1,0 +1,5 @@
+2026-08-23T20:35:12.421+07:00  INFO 16384 --- [main] c.r.c.CrmChunkingApplication : Starting CrmChunkingApplication using Java 21
+2026-08-23T20:35:13.106+07:00  INFO 16384 --- [main] c.r.c.CrmChunkingApplication : Started CrmChunkingApplication in 1.284 seconds
+2026-08-23T20:35:13.109+07:00  INFO 16384 --- [main] c.r.c.config.CrmChunkingConfig : Registered TextSplitter bean: crmTokenTextSplitter
+2026-08-23T20:35:13.109+07:00  INFO 16384 --- [main] c.r.c.config.CrmChunkingConfig : Registered TextSplitter bean: crmHeaderTextSplitter
+2026-08-23T20:35:13.110+07:00  INFO 16384 --- [main] c.r.c.CrmChunkingApplication : CRM Chunking configuration initialized successfully
